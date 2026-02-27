@@ -5,7 +5,10 @@
 # which is available at https://www.volatilityfoundation.org/license/vsl-v1.0
 #
 
+import sys
 import volatility3.cli
 
 if __name__ == "__main__":
+    sys.stderr.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")
     volatility3.cli.main()
