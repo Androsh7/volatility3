@@ -6,6 +6,7 @@
 #
 
 import sys
+
 import volatility3.cli
 
 if __name__ == "__main__":
